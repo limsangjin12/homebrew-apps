@@ -1,6 +1,6 @@
 cask "cling-mac" do
   version "1.0.0"
-  sha256 "22e9b7dd8324bedf89bbdc8a19302b92843f85278353479ed0098a2209c923d6"
+  sha256 "8331437da765b57a198b409eb188cf12aeb3a4db4afa43bcb4e522c1214df966"
 
   url "https://github.com/limsangjin12/cling-mac/releases/download/v#{version}/Cling-#{version}.zip"
   name "Cling"
